@@ -89,15 +89,16 @@ btnT11.addEventListener('click', executarTasca11);
 
 function executarTasca11() {
     let variable = inT11.value;
-    outT11.textContent = typeof variable;
+    let tipo = typeof variable;
+    outT11.textContent = tipo;
 }
 
 // TASCA 12: Llegir del DOM, convertir a número i mostrar nou tipus
 btnT12.addEventListener('click', executarTasca12);
 
 function executarTasca12() {
-    let variable = inT12.value;
-    let numero = Number(variable);
+    let dato = inT12.value;
+    let numero = Number(dato);
     outT12.textContent = typeof numero;
 }
 
@@ -121,9 +122,12 @@ btnT14.addEventListener('click', executarTasca14);
 
 function executarTasca14() {
     let edad = Number(inT14.value);
-    if (edad >= 18) {
+    if (edad >= 18) 
+    {
         outT14.textContent = "Eres mayor de edad";
-    } else {
+    } 
+    else 
+    {
         outT14.textContent = "Eres menor de edad";
     }
 }
@@ -132,11 +136,14 @@ function executarTasca14() {
 btnT15.addEventListener('click', executarTasca15);
 
 function executarTasca15() {
-    let numero = Number(inT15.value);
+    let numeroSecreto = Number(inT15.value);
     let secreto = 3;
-    if (numero === secreto) {
+    if (numeroSecreto === secreto)
+    {
         outT15.textContent = "¡Has acertado!";
-    } else {
+    } 
+    else 
+    {
         outT15.textContent = "Número incorrecto";
     }
 }
@@ -147,16 +154,16 @@ btnT16.addEventListener('click', executarTasca16);
 function executarTasca16() {
     let any = Number(inT16.value);
 
-    if (any >= 2013) {
-        outT16.textContent = "Generación Alfa";
+    if (any >= 2025) {
+        outT16.textContent = "Eres Generación Beta";
+    } else if (any >= 2013) {
+        outT16.textContent = "Eres Generación Alfa";
     } else if (any >= 1997) {
-        outT16.textContent = "Generación Z";
+        outT16.textContent = "Eres Generación Z";
     } else if (any >= 1981) {
-        outT16.textContent = "Generación Millennial";
-    } else if (any >= 1965) {
-        outT16.textContent = "Generación X";
+        outT16.textContent = "Eres Generación Milennial";
     } else {
-        outT16.textContent = "Generación Baby Boomer o anterior";
+        outT16.textContent = "Eres Generación Baby Boomer o anterior";
     }
 }
 
@@ -169,7 +176,7 @@ btnT17.addEventListener('click', executarTasca17);
 
 function executarTasca17() {
     let numero = Number(inT17.value);
-    for (let i = numero; i >= 0; i--) {
+    for (let i = 0; i <= numero; i++) {
         console.log(i);
     }
 }
@@ -178,12 +185,8 @@ btnT18.addEventListener('click', executarTasca18);
 
 function executarTasca18() {
     let numero = Number(inT18.value);
-    let numeros = [];
     for (let i = numero; i >= 0; i--) {
-        numeros.push(i);
-    }
-    for (let i in numeros) {
-        console.log(numeros[i]);
+        console.log(i);
     }
 }
 
